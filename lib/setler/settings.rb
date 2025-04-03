@@ -60,7 +60,7 @@ module Setler
             var: var.to_s,
             thing_type: @object.try(:class).try(:base_class).try(:to_s),
             thing_id: @object.try(:id)
-          ).update_attributes({ :value => value })
+          ).update({ :value => value })
         end
       rescue ActiveRecord::RecordNotUnique
         # find_or_create_by is not atomic. If we run into a race condition and wind up trying
