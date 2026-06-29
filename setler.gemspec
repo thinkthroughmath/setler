@@ -18,8 +18,8 @@ Gem::Specification.new do |s|
   s.executables   = `git ls-files -- bin/*`.split("\n").map{ |f| File.basename(f) }
   s.require_paths = ["lib"]
 
-  s.add_dependency('activerecord', '~>7.1.5.1')
-  s.add_dependency('rails',        '~>7.1.5.1')
+  s.add_dependency('activerecord', '~> 7.1')
+  s.add_dependency('rails',        '~> 7.1')
 
   s.add_development_dependency('sqlite3')
   s.add_development_dependency('rake')
